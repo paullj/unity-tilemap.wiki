@@ -1,2 +1,4 @@
-- TileMap[#]
-- TileRenderer[#]
+
+***
+### - [[Tile Map|TileMap]]
+### - [[Tile Renderer|TileRenderer]]
