@@ -1,5 +1,5 @@
-# Home
-# Get Started
-# Components
-   ## - TileMap
-   ## - TileRenderer
+## Home
+## Get Started
+## Components
+   ### - TileMap
+   ### - TileRenderer
