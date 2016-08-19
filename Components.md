@@ -1,4 +1,4 @@
 
 ***
-### - [[Tile Map|TileMap]]
-### - [[Tile Renderer|TileRenderer]]
+### - [[Tile Map|TileMap Component]]
+### - [[Tile Renderer|TileRenderer Component]]
