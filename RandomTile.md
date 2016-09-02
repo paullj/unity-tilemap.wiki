@@ -1,0 +1,1 @@
+The RandomTileis a tile type and derives from ScriptableTile. It randomly selects tiles from a list when you place the tile.
