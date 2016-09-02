@@ -1,1 +1,1 @@
-aad
+The AutoTile is a tile type and derives from [ScriptableTile](https://github.com/toinfiniityandbeyond/unity-tilemap/wiki/ScriptableTile). It automatically handles tile transitions using bit-masking to select the tile needed.
